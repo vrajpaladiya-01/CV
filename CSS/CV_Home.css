@@ -1,0 +1,507 @@
+body{
+font-family:'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+.premium-navbar{
+background:rgba(25,25,35,0.75);
+backdrop-filter:blur(12px);
+padding:20px 0;
+box-shadow:0 5px 25px rgba(0,0,0,0.35);
+}
+
+.logo-text{
+font-size:28px;
+font-weight:700;
+color:white;
+}
+
+/* NAV LINKS */
+
+.nav-link{
+color:white;
+font-weight:600;
+margin-left:35px;
+position:relative;
+text-decoration:none;
+}
+
+/* ACTIVE COLOR */
+
+.nav-link.active{
+color:#f28c48 !important;
+}
+
+/* UNDERLINE HOVER ONLY FOR NON-ACTIVE LINKS */
+
+.nav-link:not(.active)::after{
+content:"";
+position:absolute;
+width:0%;
+height:2px;
+background:#f28c48;
+left:0;
+bottom:-6px;
+transition:0.4s ease;
+}
+
+.nav-link:not(.active):hover::after{
+width:100%;
+}
+
+.nav-link:hover{
+color:white;
+}
+
+/* MOBILE DESIGN */
+
+.custom-toggler{
+border:none;
+}
+
+.navbar-toggler{
+border-color:white;
+}
+
+.navbar-toggler-icon{
+filter: invert(1);
+}
+
+
+
+/* HERO */
+
+.hero-section{
+min-height:100vh;
+background:linear-gradient(90deg,#3d3a45 55%, black 100%);
+color:white;
+display:flex;
+align-items:center;
+}
+
+.hero-row{
+padding-top:80px;
+}
+
+.small-title{
+color:#cfcfcf;
+}
+
+.hero-title{
+font-size:60px;
+font-weight:700;
+}
+
+.credit{
+color:#cfcfcf;
+}
+
+.divider{
+border-top:1px solid rgba(255,255,255,0.2);
+margin:25px 0;
+}
+
+.cv-btn{
+background:#f28c48;
+color:white;
+padding:12px 30px;
+font-weight:600;
+}
+
+.cv-btn:hover{
+background:#e67e3d;
+}
+
+.hero-img{
+max-height:85vh;
+}
+
+
+/* =========================
+   GRADUATION SECTION
+========================= */
+
+.education-section{
+padding:110px 0;
+background:linear-gradient(180deg,#5b5862 0%, #3d3a45 100%);
+color:white;
+}
+
+.edu-title{
+font-size:48px;
+font-weight:700;
+}
+
+.edu-subtitle{
+color:#dcdcdc;
+max-width:750px;
+margin:auto;
+margin-top:15px;
+line-height:1.9;
+}
+
+.edu-card{
+background:rgba(255,255,255,0.05);
+padding:35px;
+border-radius:14px;
+height:100%;
+transition:0.4s;
+box-shadow:0 15px 35px rgba(0,0,0,0.3);
+}
+
+.edu-card:hover{
+transform:translateY(-12px);
+background:rgba(255,255,255,0.1);
+}
+
+.edu-inst{
+color:#f28c48;
+font-weight:600;
+margin-top:8px;
+}
+
+.edu-year{
+font-weight:600;
+margin-top:5px;
+}
+
+.edu-text{
+color:#e6e6e6;
+line-height:1.8;
+margin-top:12px;
+font-size:15px;
+}
+
+
+
+/* ===============================
+   FRESHERS JOURNEY & PROJECTS SECTION
+================================ */
+
+.xp-section{
+padding:110px 0;
+background:linear-gradient(180deg,#2f2c38 0%, #5b5862 100%);
+color:#ffffff;
+}
+
+/* TITLE */
+
+.exp-title{
+font-size:50px;
+font-weight:700;
+margin-bottom:18px;
+letter-spacing:1px;
+}
+
+/* SUBTITLE */
+
+.exp-subtitle{
+color:#dcdcdc;
+max-width:750px;
+margin:auto;
+margin-bottom:55px;
+line-height:1.9;
+font-size:16px;
+}
+
+/* TIMELINE LINE */
+
+.exp-line{
+width:80%;
+height:1px;
+background:rgba(255,255,255,0.35);
+margin:45px auto;
+}
+
+/* ITEM SPACING */
+
+.exp-item{
+margin-top:10px;
+}
+
+/* DATE */
+
+.exp-date{
+color:#e4e4e4;
+font-size:18px;
+font-weight:500;
+}
+
+/* ROLE TITLE */
+
+.exp-role{
+color:#f28c48;
+font-weight:700;
+font-size:20px;
+margin-bottom:12px;
+}
+
+/* DESCRIPTION */
+
+.exp-text{
+color:#e6e6e6;
+line-height:1.85;
+font-size:15px;
+}
+
+/* LOCATION */
+
+.exp-location{
+font-weight:600;
+margin-top:12px;
+color:#ffffff;
+}
+
+/* GITHUB BUTTON */
+
+.github-btn{
+display:inline-block;
+margin-top:12px;
+background:#f28c48;
+color:#ffffff;
+padding:10px 24px;
+border-radius:7px;
+font-weight:600;
+text-decoration:none;
+transition:0.35s ease;
+box-shadow:0 6px 15px rgba(0,0,0,0.25);
+}
+
+.github-btn:hover{
+background:#e67e3d;
+transform:translateY(-2px);
+color:#ffffff;
+}
+
+
+
+.portfolio-card{
+background:rgba(255,255,255,0.05);
+border-radius:10px;
+overflow:hidden;
+transition:0.4s;
+height:260px;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+}
+
+.portfolio-card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.portfolio-card h6{
+padding:12px;
+font-weight:600;
+color:#dcdcdc;
+text-align:center;
+}
+
+.section-title{
+   font-size: 50px;
+   font-weight: 600;
+   padding-top: 100px;
+}
+
+
+
+
+
+/* ------------------------    about Section ----------------------------- */
+
+
+.about-section{
+padding:120px 0;
+background:linear-gradient(0deg,#5b5862 0%, #2f2c38 100%);
+color:white;
+}
+
+.about-title{
+font-size:42px;
+font-weight:700;
+margin-bottom:20px;
+}
+
+.about-text{
+color:#dcdcdc;
+line-height:1.9;
+margin-bottom:20px;
+}
+
+.about-btn{
+background:#f28c48;
+border:none;
+padding:12px 28px;
+color:white;
+font-weight:600;
+border-radius:6px;
+transition:0.3s;
+}
+
+.about-btn a{
+color:white;
+text-decoration: none;
+font-weight:600;
+}
+
+.about-btn:hover{
+background:#ff8032;
+}
+
+/* SKILLS */
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:40px;
+justify-items:center;
+}
+
+.skill-circle{
+width:120px;
+height:120px;
+background:#f28c48;
+border-radius:50%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+font-weight:700;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.skill-circle span{
+font-size:26px;
+}
+
+.skill-circle p{
+font-size:13px;
+margin-top:8px;
+font-weight:600;
+color:white;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+.nav-link{
+margin-left:0;
+margin-top:12px;
+}
+
+.hero-title{
+font-size:45px;
+}
+
+.hero-content{
+text-align:center;
+}
+
+.hero-section{
+padding-top:60px;
+}
+
+.cv-btn{
+margin-bottom:40px;
+}
+
+.premium-navbar{
+padding:15px;
+background:#191923;
+}
+
+.experience-section{
+text-align:center;
+padding:70px 20px;
+}
+
+.portfolio-section{
+padding:100px 0;
+background:linear-gradient(180deg,#3d3a45 0%, #2f2c38 100%);
+color:white;
+}
+
+.portfolio-card{
+background:rgba(255,255,255,0.05);
+padding:15px;
+border-radius:8px;
+transition:0.4s;
+}
+
+.portfolio-card img{
+border-radius:6px;
+}
+
+.portfolio-card h6{
+margin-top:12px;
+font-weight:600;
+color:#dcdcdc;
+}
+
+.portfolio-card:hover{
+transform:translateY(-8px);
+background:rgba(255,255,255,0.1);
+}
+
+.xp-section{
+padding:75px 20px;
+text-align:center;
+}
+
+.exp-line{
+width:100%;
+margin:35px auto;
+}
+
+.exp-date{
+margin-bottom:8px;
+}
+
+.exp-role{
+margin-top:8px;
+font-size:19px;
+}
+
+.exp-title{
+font-size:38px;
+}
+
+.github-btn{
+display:block;
+margin:15px auto 0 auto;
+width:fit-content;
+}
+
+.portfolio-section{
+padding:70px 20px;
+}
+
+.about-left{
+margin-bottom:60px;   /* ⭐ CONTACT button niche space */
+}
+
+.skills-grid{
+margin-top:20px;
+}
+
+}
+
+@media(max-width:576px){
+
+.hero-title{
+font-size:36px;
+}
+
+.small-title{
+font-size:14px;
+}
+
+.skills-grid{
+grid-template-columns:1fr;   /* ⭐ one column */
+gap:30px;
+
+}
+}

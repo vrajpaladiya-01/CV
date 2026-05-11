@@ -1,0 +1,148 @@
+body{
+font-family:'Poppins', sans-serif;
+background:linear-gradient(90deg,#3d3a45);
+}
+
+/* NAVBAR */
+.premium-navbar{
+background:rgba(25,25,35,0.75);
+backdrop-filter:blur(12px);
+padding:20px 0;
+box-shadow:0 5px 25px rgba(0,0,0,0.35);
+}
+
+.logo-text{
+font-size:28px;
+font-weight:700;
+color:white;
+}
+
+/* NAV LINKS */
+
+.nav-link{
+color:white;
+font-weight:600;
+margin-left:35px;
+position:relative;
+text-decoration:none;
+}
+
+/* ACTIVE COLOR */
+
+.nav-link.active{
+color:#f28c48 !important;
+}
+
+/* UNDERLINE HOVER ONLY FOR NON-ACTIVE LINKS */
+
+.nav-link:not(.active)::after{
+content:"";
+position:absolute;
+width:0%;
+height:2px;
+background:#f28c48;
+left:0;
+bottom:-6px;
+transition:0.4s ease;
+}
+
+.nav-link:not(.active):hover::after{
+width:100%;
+}
+
+.nav-link:hover{
+color:white;
+}
+
+/* MOBILE DESIGN */
+
+.custom-toggler{
+border:none;
+}
+
+.navbar-toggler{
+border-color:white;
+}
+
+.navbar-toggler-icon{
+filter: invert(1);
+}
+
+
+
+
+
+/* Section */
+.skills-section {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.skills-section h1 {
+    color: white;
+    font-size: 58px;
+    margin-top: 50px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #bbb;
+    margin-bottom: 50px;
+}
+
+/* Cards Layout */
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Card Base */
+.card {
+    width: 300px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: left;
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.05);
+    transition: 0.4s ease;
+}
+
+/* Hover Effect */
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* Card Text */
+.card{
+    border: 1px solid white;
+}
+
+.card h2 {
+    color: #f28c48;
+    margin-bottom: 20px;
+}
+
+.card ul {
+    list-style: none;
+}
+
+.card ul li {
+    color: white;
+    margin: 10px 0;
+    position: relative;
+    padding-left: 20px;
+}
+
+.card:hover{
+    box-shadow: 0 0 25px rgba(249, 115, 22, 0.5);
+}
+
+/* Tick icon */
+.card ul li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #4ade80;
+}
